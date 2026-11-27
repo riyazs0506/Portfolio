@@ -188,6 +188,33 @@ section{position:relative;padding:clamp(80px,14vh,170px) clamp(20px,6vw,120px)}
 .xp-row .yr{font-family:var(--disp);font-size:20px;color:var(--gold);letter-spacing:.1em;text-align:right;white-space:nowrap}
 .xp-row .now{display:inline-block;margin-top:8px;font:500 10px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#7bd88f;border:1px solid rgba(123,216,143,.35);padding:4px 10px;border-radius:20px}
 
+/* ---------- CLIENT WALL ---------- */
+.clients{padding-top:clamp(70px,11vh,130px);padding-bottom:clamp(70px,11vh,130px)}
+.clients .ck{font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.clients .ch{font-family:var(--disp);font-weight:400;font-size:clamp(54px,9vw,128px);line-height:.88;letter-spacing:.01em}
+.clients .ch span{display:block}
+.clients .ch .ol{color:transparent;-webkit-text-stroke:1.5px rgba(242,237,227,.55)}
+.clients .cs{max-width:620px;margin-top:26px;font-size:clamp(15px,1.5vw,18px);color:var(--muted)}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:clamp(40px,7vh,70px)}
+.lg{flex:0 0 calc((100% - 5*18px)/6);height:118px;background:#f8f5ee;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 14px;color:#16130e;transition:transform .45s var(--e),box-shadow .45s var(--e);overflow:hidden;min-width:0}
+.lg:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.55),0 0 0 1px var(--gold)}
+.lg .mk{height:42px;width:auto;flex:none}
+.lg .mk.tall{height:52px}.lg .mk.round{border-radius:50%}
+.lg .full{max-height:72px;max-width:100%;width:auto;object-fit:contain}
+.lg .full.wide{max-height:none;width:92%}
+.lg .chip{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none;padding:6px}
+.lg .chip.dark{background:#14110d}
+.lg .chip svg,.lg .chip img{width:100%;height:100%}
+.lg .wm{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.lg .wm.c{align-items:center;text-align:center}
+.lg .wm b{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lg .wm b.sans{font-family:var(--sans);letter-spacing:-.01em}
+.lg .wm b.sans.wide{letter-spacing:.14em;font-size:14px}
+.lg .wm b.serif{font-family:var(--serif);font-weight:400;font-size:17px}
+.lg .wm small{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#6d675c;margin-top:4px;white-space:nowrap}
+@media(max-width:1100px){.lg{flex-basis:calc((100% - 3*18px)/4)}}
+@media(max-width:700px){.logos{gap:12px}.lg{flex-basis:calc((100% - 12px)/2);height:96px;gap:8px;padding:12px 10px}.lg .mk,.lg .chip{height:30px}.lg .chip{width:30px;padding:4px;border-radius:8px}.lg .mk.tall{height:38px}.lg .wm b{font-size:12px}.lg .wm b.serif{font-size:14px}.lg .wm b.sans.wide{font-size:11px;letter-spacing:.06em}.lg .wm small{font-size:8px;letter-spacing:.1em}.lg .full{max-height:56px}}
+
 /* ---------- CONTACT ---------- */
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:start}
 .big-cta{font-family:var(--disp);font-size:clamp(46px,8vw,110px);line-height:.9;letter-spacing:.02em}
@@ -297,6 +324,33 @@ footer b{font-family:var(--disp);font-size:18px;color:var(--ink);letter-spacing:
 <div class="marq" aria-hidden="true">
   <div class="t">PYTHON<i>✦</i>JAVA<i>✦</i>FLASK<i>✦</i>MYSQL<i>✦</i>SOCKET.IO<i>✦</i>UI/UX<i>✦</i>REST APIs<i>✦</i>PYTHON<i>✦</i>JAVA<i>✦</i>FLASK<i>✦</i>MYSQL<i>✦</i>SOCKET.IO<i>✦</i>UI/UX<i>✦</i>REST APIs<i>✦</i></div>
 </div>
+
+<!-- CLIENTS -->
+<section id="clients" class="solid clients">
+  <div class="max">
+    <p class="ck">Client Wall — Brands I've Built For</p>
+    <h2 class="ch"><span>NAMES ON</span><span class="ol">THE WALL.</span></h2>
+    <p class="cs">Agencies, retail, manufacturing, export, fitness, real estate and local businesses — different industries, one brief: build something people remember.</p>
+    <div class="logos">
+      <a class="lg" href="https://nexverrtech.com/" target="_blank" rel="noopener" title="Nexverr Technologies" data-reveal><img src="assets/clients/nexverr.png" alt="" class="mk"><span class="wm"><b class="sans">NEXVERR</b><small>Technologies</small></span></a>
+      <a class="lg" href="https://visionary-x.in" target="_blank" rel="noopener" title="Visionary X" data-reveal><span class="chip dark"><img src="assets/clients/visionaryx.png" alt=""></span><span class="wm"><b class="sans">Visionary X</b></span></a>
+      <a class="lg" href="https://flintora.nexverrtech.com/" target="_blank" rel="noopener" title="Flintora" data-reveal><svg class="mk" viewBox="0 0 486 735" aria-hidden="true"><path fill="#ff800d" d="M96 227 486 0 413 181 16 416z"/><path fill="#ff9810" d="M16 416 376 125 413 181z"/><path fill="#ffa912" d="M486 0 413 181 376 125z"/><path fill="#ff800d" d="M169 327 338 403 0 735z"/><path fill="#ffa912" d="M291 385 338 403 0 735z"/></svg><span class="wm"><b class="sans wide">FLINTORA</b></span></a>
+      <a class="lg" href="https://cricbook.nexverrtech.com" target="_blank" rel="noopener" title="CRICBOOK" data-reveal><span class="chip" style="background:#173f32"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="#d8c49a"/><path d="M9.5 10.5c3.5 2.5 3.5 8.5 0 11M22.5 10.5c-3.5 2.5-3.5 8.5 0 11" stroke="#173f32" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="1.6 1.8"/></svg></span><span class="wm"><b class="sans" style="color:#173f32">CRICBOOK</b></span></a>
+      <a class="lg" href="https://kongu-nila-matrimony.vercel.app/" target="_blank" rel="noopener" title="Kongu Nila Matrimony" data-reveal><span class="chip" style="background:#4a1420"><svg viewBox="0 0 100 100" fill="none" stroke="#e8d39a" aria-hidden="true"><circle cx="50" cy="50" r="46" stroke-width="1.5" stroke-dasharray="2.5 3.5" opacity=".45"/><circle cx="50" cy="50" r="34" stroke-width="1.2" opacity=".75"/><path d="M50 15C56 29 68 42 85 50C68 58 56 71 50 85C44 71 32 58 15 50C32 42 44 29 50 15Z" stroke-width="2.5" fill="rgba(232,211,154,.1)"/><circle cx="50" cy="50" r="6" stroke-width="2"/><circle cx="50" cy="50" r="2.5" fill="#e8d39a" stroke="none"/></svg></span><span class="wm"><b class="serif" style="color:#4a1420">Kongu Nila</b><small>Matrimony</small></span></a>
+      <a class="lg" href="https://divine.mohammedriyazs0506.workers.dev/" target="_blank" rel="noopener" title="Sri Nagaraja Temple" data-reveal><span class="wm c"><b class="serif" style="color:#a4801f;letter-spacing:.08em">SRI NAGARAJA</b><small>Temple</small></span></a>
+      <a class="lg" href="https://studiozd.in" target="_blank" rel="noopener" title="Studioz D" data-reveal><img src="assets/clients/studiozd.webp" alt="" class="mk round"><span class="wm"><b class="sans wide">STUDIOZ D</b></span></a>
+      <a class="lg" href="https://xavionfitness.in" target="_blank" rel="noopener" title="Xavion Fitness Studio" data-reveal style="background:#111"><img src="assets/clients/xavion.png" alt="Xavion Fitness Studio" class="full"></a>
+      <a class="lg" href="https://vaishnav.mohammedriyazs0506.workers.dev/" target="_blank" rel="noopener" title="Vaishnav Infrastructure" data-reveal style="background:#0e1a33"><img src="assets/clients/vaishnav.png" alt="Vaishnav Infrastructure" class="full"></a>
+      <a class="lg" href="https://ponsankaragencies.in/" target="_blank" rel="noopener" title="Ponsankar Agencies" data-reveal><img src="assets/clients/ponsankar.png" alt="" class="mk"><span class="wm"><b class="sans">Ponsankar</b><small>Agencies</small></span></a>
+      <a class="lg" href="https://biotonic.mohammedriyazs0506.workers.dev/" target="_blank" rel="noopener" title="Biotonic" data-reveal><img src="assets/clients/biotonic.png" alt="Biotonic" class="full wide"></a>
+      <a class="lg" href="https://akmi.mohammedriyazs0506.workers.dev/" target="_blank" rel="noopener" title="AKMI International" data-reveal><img src="assets/clients/akmi.svg" alt="AKMI International" class="full"></a>
+      <a class="lg" href="https://cibi-e0z.pages.dev/" target="_blank" rel="noopener" title="Cibi Solar" data-reveal><svg class="mk" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="5" fill="#f4cf4c"/><circle cx="17" cy="11.4" r="3.9" fill="#122d3b"/><path d="M7.6 25.4 10.4 18h13.2l2.8 7.4z" stroke="#122d3b" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 21.7h15.6M17 18v7.4" stroke="#122d3b" stroke-width="1.5" stroke-linecap="round"/></svg><span class="wm"><b class="sans" style="color:#122d3b">Cibi Solar</b></span></a>
+      <a class="lg" href="https://zamzamro.in" target="_blank" rel="noopener" title="Zam Zam Pure Water System" data-reveal><img src="assets/clients/zamzam.png" alt="" class="mk tall"><span class="wm"><b class="serif" style="color:#14284b">Zam Zam</b><small>Pure Water</small></span></a>
+      <a class="lg" href="https://sriaadhikumaran.nexverrtech.com/" target="_blank" rel="noopener" title="Sri Aadhi Kumaran Batteries" data-reveal><span class="chip" style="background:#c8102e"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 7-3 5h4l-3 5"/><path d="M14.856 6H16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.935"/><path d="M22 14v-4"/><path d="M5.14 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2.936"/></svg></span><span class="wm"><b class="sans">Sri Aadhi</b><small>Kumaran Batteries</small></span></a>
+      <a class="lg" href="https://thirupathi-painting.nexverrtech.com/" target="_blank" rel="noopener" title="Thirupathi Painting Contractors" data-reveal><span class="chip dark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 45V22.5a17 17 0 0 1 34 0V45" fill="none" stroke="#d5b779" stroke-width="1.6"/><path d="M15.5 18.2h17v1.6h-.9c-.4-1-.9-1.5-1.9-1.5h-3.6v15.4c0 1.3.5 1.7 1.8 1.8v.9h-7.8v-.9c1.3-.1 1.8-.5 1.8-1.8V18.3h-3.6c-1 0-1.5.5-1.9 1.5h-.9z" fill="#d5b779"/><path d="M4 45h40" stroke="#d5b779" stroke-width="1.6"/></svg></span><span class="wm"><b class="serif">Thirupathi</b><small>Painting Co.</small></span></a>
+    </div>
+  </div>
+</section>
 
 <!-- STATS -->
 <section class="solid">
